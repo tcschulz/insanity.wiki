@@ -1,5 +1,1 @@
-## Instructions:
-
-"On the page in your wiki where you document how you arrived at your velocity; use the stories and tasks that now have points/hours identified to perform the analysis shown on slide 32 of Lecture 8 and predict how many iterations you will need to complete your project. (Don't worry if you need more time than we actually have; I just want you to get comfortable with using these techniques for planning.)
-
-For each subsequent iteration, you will return to this page in your wiki to document what your actual velocity was for Iteration N-1 and use that to update your planning for Iteration N. That is, for each iteration, you will take the velocity of the previous iteration and use that as your velocity for the current iteration and then make a new projection based on the current set of stories and tasks to monitor your overall progress."
+![](https://github.com/tcschulz/project_extras/blob/master/chart.PNG)
