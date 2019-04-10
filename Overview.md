@@ -1,4 +1,5 @@
-- What is your project all about? What are you trying to achieve?
+This project is aimed to spread awareness about Brett Favre's greatness and legacy. 
+
 - What technologies are you using?
 - How are you deploying your system?
 - What design decisions have you made?
